@@ -1,0 +1,13 @@
+langchain==0.3.*
+langchain-groq==0.2.*
+langchain-community==0.3.*
+langgraph==0.2.*
+chromadb==0.5.*
+sentence-transformers==3.*
+ddgs>=1.0
+pandas==2.*
+plotly==5.*
+python-dotenv==1.*
+pyarrow>=14.0
+fastapi>=0.111,<0.120
+uvicorn[standard]>=0.29
